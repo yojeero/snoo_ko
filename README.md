@@ -1,6 +1,6 @@
 <img src="preview/ko_1.webp" width="100%">   
 
-<img src="https://img.shields.io/badge/Kozgov-7678ed?style=for-the-badge" width="40%" alt="SnooKo">   
+# Сайт установки систем отопления, водоснабжения и обслуживания.    
 
 Ключевые возможности 🧼         
 
@@ -14,9 +14,8 @@
 - Сервисные и функциональные карты (Yandex Maps API)   
 
 #### Tech Stack   
-```
+
 Bun | Vite | Biome | Tailwind CSS | Vanilla JS
-```   
 
 #### Commands
 
